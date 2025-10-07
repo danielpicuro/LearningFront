@@ -1,4 +1,13 @@
 .App button {
   padding: 8px 16px;
   font-size: 1rem;
+  background-color: royalblue;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.App button:hover {
+  background-color: dodgerblue;
 }
